@@ -1,1 +1,2 @@
-Welcome to the docs wiki!
+# [Definition of Done](https://github.com/silenca/docs/wiki/Definition-of-Done)
+# [GIT and CI workflow](https://github.com/silenca/docs/wiki/GIT-and-CI-workflow/)

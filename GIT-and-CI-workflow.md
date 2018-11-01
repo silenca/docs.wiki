@@ -22,7 +22,7 @@
 * The developer merge dev_Y with branch STAGE on server.
 
 ### Hot Fix
-![](https://drive.google.com/file/d/1BQwVXURABZg_loRkwOqQ21nmGx6mrpiI/view?usp=sharing)
+![](https://cryptopnl.io/uploads/git-pr.jpg)
 * Checkout from PROD branch
 * Create hotfix_Y branch
 * Do code

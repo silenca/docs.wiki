@@ -1,4 +1,4 @@
-![](https://cryptopnl.io/silenca2/assets/images/logo-silencatech.png)
+![](http://silencatech.com/outsource/wp-content/themes/Silencatheme/images/logo-new.png)
 # CONTACTS
 ## UA
 Velyka Vasylkivska St,
